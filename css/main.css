@@ -1726,8 +1726,9 @@ svg {
 }
 
 .past-work-card {
-  background-color: #151515;
+  /* background-color: #151515; */
   padding: 1rem;
+  padding: 0 !important;
   border-radius: 40px;
   min-height: 700px;
 }
