@@ -311,6 +311,30 @@ em {
   max-width: 704px;
 }
 
+/* company logos on home, wraps to new rows as logos are added */
+.logo-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  --logo-gap: 3vw;
+  gap: 40px var(--logo-gap);
+  margin: 0 0 3rem;
+  padding: 0 24px;
+  list-style: none;
+}
+
+.logo-list li {
+  /* never less than two per row on small screens */
+  width: min(150px, calc(50% - var(--logo-gap) / 2));
+}
+
+.logo-list img {
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: 0.65;
+}
+
 /* navbar  */
 
 .main-nav a {
