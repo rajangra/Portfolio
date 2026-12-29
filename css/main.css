@@ -238,7 +238,7 @@ nav a:hover {
 }
 
 body {
-  min-height: 110vh;
+  min-height: 100vh;
   font-family:
     "PPNeueMontreal-Medium",
     -apple-system,
@@ -259,6 +259,56 @@ body {
 
 em {
   font-family: "PPEditorialOld-Italic";
+}
+
+/* site header, matches blog.rajangra.com. Sits over the page so layouts don't shift */
+
+.site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  width: 100%;
+  max-width: 728px;
+  margin-inline: auto;
+  padding: 28px 24px;
+  line-height: 1.5;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 24px;
+  margin: 0 0 0 auto;
+}
+
+.site-header a {
+  padding-block: 10px;
+  font-family: var(--font-sans);
+  font-size: 17px;
+  color: white;
+  opacity: 1;
+}
+
+.site-header a:hover,
+.site-header nav a:not([aria-current]) {
+  color: var(--color-gray-blue);
+}
+
+.site-header nav a:not([aria-current]):hover {
+  color: white;
+}
+
+.site-header a:focus-visible {
+  outline: 2px solid var(--color-not-white);
+  outline-offset: 4px;
+}
+
+/* line the home hero up with the header text */
+.site-header ~ main .container-hero {
+  max-width: 704px;
 }
 
 /* navbar  */
@@ -1677,7 +1727,7 @@ svg {
 
 @media (max-width: 767px) {
   body {
-    min-height: 120vh;
+    min-height: 100vh;
   }
 
   .case-study-section {
