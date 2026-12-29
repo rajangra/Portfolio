@@ -22,14 +22,6 @@
   font-style: italic;
 }
 
-/* PP  Neue Montreal Regular */
-@font-face {
-  font-family: "PPNeueMontreal-Regular";
-  src: url("/fonts/PPNeueMontreal-Regular.woff") format("woff");
-  font-weight: normal;
-  font-style: normal;
-}
-
 /* Bold */
 @font-face {
   font-family: "PPNeueMontreal-Bold";
@@ -107,7 +99,7 @@
   --color-nice-purple: #3a16ed; /* technically called electric indigo */
 
   /* fonts */
-  --font-sans: "PPNeueMontreal-Regular", sans-serif;
+  --font-sans: "PPNeueMontreal-Book", sans-serif;
   --font-serif: "PPEditorialOld-Regular", serif;
 }
 
@@ -248,7 +240,7 @@ nav a:hover {
 body {
   min-height: 110vh;
   font-family:
-    "PPNeueMontreal-Regular",
+    "PPNeueMontreal-Book",
     -apple-system,
     BlinkMacSystemFont,
     "Helvetica Neue",
