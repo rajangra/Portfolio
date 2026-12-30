@@ -306,6 +306,24 @@ em {
   outline-offset: 4px;
 }
 
+/* home only: fade the links in once the gradient has dropped in.
+   1.75s = slowest .circle delay (0.25s) + drop-in duration (1.5s) */
+.site-header-intro nav {
+  animation: header-links-in 0.6s ease-out 1.75s backwards;
+}
+
+@keyframes header-links-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header-intro nav {
+    animation: none;
+  }
+}
+
 /* line the home hero up with the header text */
 .site-header ~ main .container-hero {
   max-width: 704px;
